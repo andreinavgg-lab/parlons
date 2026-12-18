@@ -1,0 +1,9 @@
+[
+  { "id": "cafe", "icon": "☕", "title_es": "Café", "title_fr": "Au café", "review": "pending" },
+  { "id": "airport", "icon": "✈️", "title_es": "Aeropuerto", "title_fr": "À l'aéroport", "review": "pending" },
+  { "id": "hotel", "icon": "🏨", "title_es": "Hotel", "title_fr": "À l'hôtel", "review": "pending" },
+  { "id": "market", "icon": "🛒", "title_es": "Mercado", "title_fr": "Au marché", "review": "pending" },
+  { "id": "restaurant", "icon": "🍽️", "title_es": "Restaurante", "title_fr": "Au restaurant", "review": "pending" },
+  { "id": "interview", "icon": "💼", "title_es": "Entrevista", "title_fr": "L'entretien d'embauche", "review": "pending" },
+  { "id": "lost", "icon": "🗺️", "title_es": "Perderse en la ciudad", "title_fr": "Perdue en ville", "review": "pending" }
+]

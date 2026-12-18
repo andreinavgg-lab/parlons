@@ -1,0 +1,26 @@
+[
+  {
+    "id": "maison",
+    "fr": "maison",
+    "es": "casa",
+    "pos": "noun",
+    "gender": "f",
+    "example_fr": "La maison est grande.",
+    "example_es": "La casa es grande.",
+    "level": "A1",
+    "tags": ["hogar"],
+    "review": "pending"
+  },
+  {
+    "id": "livre",
+    "fr": "livre",
+    "es": "libro",
+    "pos": "noun",
+    "gender": "m",
+    "example_fr": "Le livre est sur la table.",
+    "example_es": "El libro está sobre la mesa.",
+    "level": "A1",
+    "tags": ["objetos"],
+    "review": "pending"
+  }
+]
